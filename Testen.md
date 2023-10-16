@@ -1,7 +1,9 @@
 Lighthouse test van de site van nissan.nl:
-![Image (16)](https://github.com/Metehan2003/all-human-accessible-website/assets/144008559/1dc1e58c-a951-49b9-9885-39a23d5eebaa)
+![Schermafbeelding 2023-10-16 195412](https://github.com/Metehan2003/all-human-accessible-website/assets/144008559/ff553188-019f-4d43-a7c8-6d0e24489650)
 
-- Lage performance (snelheid) score van 8. Dat kan opgelost worden door niet gebruikte Java script en css code te verwijderen.
 - Een hoge toegankelijkheids score van 90.
-- Een Effectiviteits score van 86.
-- Een SEO score van 91. Dit betekent dat de code voldoet aan de eisen van de search engine bijvoorbeeld van google chrome.
+
+Problemen:
+-Voor list items zijn geen parents gebruikt zoals ul,ol, of menu. Ik zou die erin zetten.
+-De H elementen zijn niet op juiste volgorde neergezet dat is slecht voor de semantiek van de site. Ik zou de elmenten op de juiste volgorde plaatsen.
+
