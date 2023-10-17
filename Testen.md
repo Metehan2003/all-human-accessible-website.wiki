@@ -9,10 +9,10 @@ Problemen:
 
 Handmatige test van nissan.nl:
 
--Ik heb de site met keyboard gedaan. Daarbij heb ik tab gebruikt. Je kan met tab door heel de site heen gaan. 
-- Als je naar het menu gaat en het scherm kleiner maakt dan is het nog steeds zichtbaar wat de tab heeft geselecteerd omdat de site respnsive is.
+-Ik heb de site met keyboard getest. Daarbij heb ik tab gebruikt. Je kan met tab door heel de site heen gaan. 
+- Als je naar het menu gaat en het scherm kleiner maakt dan is het nog steeds zichtbaar wat de tab heeft geselecteerd. Dat komt omdat de site responsive is.
 - Ik heb de screenreader gebruikt en dat werkt ook goed bij de site. Bij de plaatjes werkt de screenreader ook goed.
-- Ik heb de kleur en contrast getest met de axe extention maar dat is niet gelukt omdat de site geen axe extention laat runnen daarom heb ik
+- Ik heb de kleur en contrast getest met de axe extention maar dat is niet gelukt omdat de site geen axe extention laat runnen. Ik heb daarom
 de site van chatgdp gebruikt en als uitslag klopte de verhouding van het contrast niet.
 
 
