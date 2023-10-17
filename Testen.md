@@ -15,6 +15,7 @@ Handmatige test van nissan.nl:
 - Ik heb de kleur en contrast getest met de axe extention maar dat is niet gelukt omdat de site geen axe extention laat runnen. Ik heb daarom
 de site van chatgdp gebruikt en als uitslag klopte de verhouding van het contrast niet.
 -De elementen testen is niet gelukt omdat de screenreader niet werkte door control en alt te drukken.
--
+-Bij de headings en landmarks test heb ik gekeken naar bepaalde elementen die zijn gebruikt in de code dat handig is voor de screenreader.
+het gaat daarbij om nav, headings 1 tot 6, en main. Er zijn geen headings gebruikt bij de site. Er zit wel een main in. Ik heb geen nav gezien in de code.
 
 
