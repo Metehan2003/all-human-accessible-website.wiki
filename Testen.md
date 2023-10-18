@@ -1,5 +1,5 @@
 Kleuren ccontrast test met de colour contrast analyzer (cca):
-De test keurd het contrast goed als de lichtheid word aangepast.
+De test keurt het contrast goed als de lichtheid word aangepast.
 ![Schermafbeelding 2023-10-18 115009](https://github.com/Metehan2003/all-human-accessible-website/assets/144008559/59ce9735-821a-41a0-a425-99d9f88fc770)
 
 
