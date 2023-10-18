@@ -1,3 +1,7 @@
+Kleuren ccontrast test met de colour contrast analyzer (cca):
+![Schermafbeelding 2023-10-18 115009](https://github.com/Metehan2003/all-human-accessible-website/assets/144008559/59ce9735-821a-41a0-a425-99d9f88fc770)
+
+
 Lighthouse test van de site van nissan.nl:
 ![Schermafbeelding 2023-10-16 195412](https://github.com/Metehan2003/all-human-accessible-website/assets/144008559/ff553188-019f-4d43-a7c8-6d0e24489650)
 
