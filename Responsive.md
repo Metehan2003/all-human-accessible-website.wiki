@@ -4,7 +4,6 @@ De site is nu responsive:
 ![image](https://github.com/Metehan2003/all-human-accessible-website/assets/144008559/4c3596f4-5749-4764-932b-4e65ea9867a4)
 - Iphone XR
 ![image](https://github.com/Metehan2003/all-human-accessible-website/assets/144008559/cea99c86-114b-48b0-a81b-94127032b5bd)
-- 
 
 
 - HTML: 
